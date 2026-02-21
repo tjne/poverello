@@ -2,6 +2,15 @@
 icon: simple/markdown
 ---
 
+<style type="text/css" data-styled-jsx="">
+
+@keyframes scroll-hint{0%,to{opacity:1;transform:translateY(0)}50%{opacity:.3;transform:translateY(8px)}}
+
+H2{animation:2s ease-in-out infinite scroll-hint}@keyframes fadeSlideIn{0%{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}@keyframes fadeIn{0%{opacity:0}to{opacity:1}}@keyframes breathe{0%,to{opacity:.5;transform:scale(1)}50%{opacity:1;transform:scale(1.05)}}
+
+</style>
+
+
 # Markdown in 5min
 
 ## Headers

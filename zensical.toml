@@ -17,12 +17,12 @@ site_name = "Poverello Messages"
 # meaningful description of the site content for use by search engines.
 #
 # Read more: https://zensical.org/docs/setup/basics/#site_description
-site_description = "A new project generated from the default template project."
+site_description = "A guide through living."
 
 # The site_author attribute. This is used in the HTML head element.
 #
 # Read more: https://zensical.org/docs/setup/basics/#site_author
-site_author = "<your name here>"
+site_author = "tjne"
 
 # The site_url is the canonical URL for your site. When building online
 # documentation you should set this.
@@ -47,7 +47,7 @@ Copyright &copy; 2026 The authors
 nav = [
    { "Home" = "index.md" },
    {"February" = [
-        { "23" = "messages/2026.02.23.md" },
+        { "Febb 21" = "messages/2026.02.21.md" },
    ]}
 ]
 
@@ -192,7 +192,7 @@ features = [
     # user hovers over a link. This will reduce the perceived loading time
     # for the user.
     # https://zensical.org/docs/setup/navigation/#instant-prefetching
-    "navigation.instant.prefetch",
+    #"navigation.instant.prefetch",
 
     # In order to provide a better user experience on slow connections when
     # using instant navigation, a progress indicator can be enabled.
@@ -233,7 +233,7 @@ features = [
     # automatically updated with the active anchor as highlighted in the table
     # of contents.
     # https://zensical.org/docs/setup/navigation/#anchor-tracking
-    "navigation.tracking",
+    #"navigation.tracking",
 
     # When search highlighting is enabled and a user clicks on a search result,
     # Zensical will highlight all occurrences after following the link.
